@@ -1,0 +1,11 @@
+{
+  "name": "automerge",
+  "owner": { "name": "mvr347" },
+  "plugins": [
+    {
+      "name": "merge-all",
+      "source": "./plugins/merge-all",
+      "description": "Кнопка «Замержить всё»: сливает открытые PR сессии во всех репозиториях Love*"
+    }
+  ]
+}
